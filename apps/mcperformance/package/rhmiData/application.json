@@ -1,0 +1,53 @@
+{
+  "schemaVersion": "1.3.0",
+  "application": {
+    "uuid": "988e4b33-c4aa-5968-a862-014bf603c059",
+    "type": "OnlineApp",
+    "name": "mcperformance",
+    "vendor": "custom",
+    "version": "1.7.2",
+    "defaultLanguage": "en_GB",
+    "stringBundleUuid": "9f4a8e74-2251-50aa-8f47-973148e177eb",
+    "resourceBundleUuid": "2257b412-5e73-585b-add6-b404b4c20402",
+    "entryPoints": [
+      {
+        "name": "MCPERFORMANCE_ENTRY",
+        "uuid": "5fe3c45e-067a-5265-a01a-3cedc982dc27",
+        "textId": "SID_MCPERFORMANCE_TITLE",
+        "icon": "mcperformance_icon.png",
+        "insertionStateId": 20974,
+        "insertionFocusId": 2,
+        "insertionMode": "INSERT_BELOW",
+        "insertionOrder": 0,
+        "insertionPriority": 0,
+        "previewType": "NONE",
+        "bookmarkable": true,
+        "private": null,
+        "appearance": "DEFAULT",
+        "isGroupHeader": false,
+        "insertionGroup": 0
+      }
+    ],
+    "uiDescriptions": [
+      {
+        "applicationFilePath": "./uiDescriptions/ID7/application.xml",
+        "uiDescriptionFilePath": "./uiDescriptions/ID7/uiDescription.json",
+        "hmi": [
+          "ID7"
+        ]
+      }
+    ],
+    "variantGroups": [
+      {
+        "stringsPath": "./variantGroups/Common/texts",
+        "resourcesPath": "./variantGroups/Common/images",
+        "hmi": [
+          "ID7"
+        ],
+        "brands": [
+          "BMW"
+        ]
+      }
+    ]
+  }
+}
